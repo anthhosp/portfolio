@@ -1,0 +1,197 @@
+{
+  "updated_at": "2026-12-01 14:30 UTC",
+  "articles": [
+    {
+      "titre": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords...",
+      "lien": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    },
+    {
+      "titre": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a di...",
+      "lien": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
+    },
+    {
+      "titre": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled ...",
+      "lien": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    },
+    {
+      "titre": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now'...",
+      "lien": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+    },
+    {
+      "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw,...",
+      "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    },
+    {
+      "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enab...",
+      "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system...",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while ke...",
+      "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citin...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company ...",
+      "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+    },
+    {
+      "titre": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
+      "date": "2026-12-01",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Ent...",
+      "lien": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/"
+    },
+    {
+      "titre": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
+      "date": "2026-12-01",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS...",
+      "lien": "https://www.it-connect.fr/google-authenticator-ios-27-plantage-version-5-2-3/"
+    },
+    {
+      "titre": "IA : le guide pour débuter avec les outils de codage agentique",
+      "date": "2026-12-01",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Qu'est-ce qu'un outil de codage agentique ? Découvrez son fonctionnement, les différentes familles d'outils, leurs points communs et leurs différences. Le post IA : le guide pour débuter avec les outils de coda...",
+      "lien": "https://www.it-connect.fr/ia-llm-guide-debuter-avec-les-outils-de-codage-agentique/"
+    },
+    {
+      "titre": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
+      "date": "2026-12-01",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Wo...",
+      "lien": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/"
+    },
+    {
+      "titre": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+      "date": "2026-12-01",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée expl...",
+      "lien": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/"
+    },
+    {
+      "titre": "Japan's largest power company JERA hacked, operations unaffected",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+    },
+    {
+      "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+    },
+    {
+      "titre": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+    },
+    {
+      "titre": "CISA warns of hackers using AI tools to target federal agencies",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+      "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to...",
+      "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    },
+    {
+      "titre": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+      "date": "2026-11-30",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour...",
+      "lien": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/"
+    },
+    {
+      "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+      "date": "2026-11-30",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage...",
+      "lien": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/"
+    },
+    {
+      "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+      "date": "2026-11-30",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux...",
+      "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/"
+    },
+    {
+      "titre": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+      "date": "2026-11-30",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organi...",
+      "lien": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/"
+    }
+  ]
+}
