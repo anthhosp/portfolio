@@ -1,0 +1,35 @@
+name: Mise à jour Veille Technologique
+
+on:
+  schedule:
+    # Exécution tous les jours à 08h00 UTC
+    - cron: '0 8 * * *'
+  workflow_dispatch: # Permet de lancer manuellement depuis GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupération du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installation de feedparser
+        run: pip install feedparser
+
+      - name: Exécution du script de veille
+        run: python scripts/update_veille.py
+
+      - name: Commit et push de veille.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add veille.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(veille): mise à jour automatique des flux RSS" && git push)
