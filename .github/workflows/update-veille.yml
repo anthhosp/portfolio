@@ -2,9 +2,8 @@ name: Mise à jour Veille Technologique
 
 on:
   schedule:
-    # Exécution tous les jours à 08h00 UTC
-    - cron: '0 8 * * *'
-  workflow_dispatch: # Permet de lancer manuellement depuis GitHub
+    - cron: '17 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
