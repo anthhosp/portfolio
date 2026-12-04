@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-03 08:43 UTC",
+  "updated_at": "2026-12-04 14:51 UTC",
   "articles": [
     {
-      "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of...",
+      "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating ...",
+      "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state...",
+      "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From ...",
+      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said...",
+      "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    },
+    {
+      "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial m...",
+      "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    },
+    {
+      "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup e...",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+      "titre": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
+      "date": "2026-12-04",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en...",
+      "lien": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/"
+    },
+    {
+      "titre": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+      "date": "2026-12-04",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux...",
+      "lien": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/"
+    },
+    {
+      "titre": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+      "date": "2026-12-04",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’...",
+      "lien": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/"
+    },
+    {
+      "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
+      "date": "2026-12-04",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions gr...",
+      "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/"
+    },
+    {
+      "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    },
+    {
+      "titre": "OpenEMR healthcare software bugs exploited for credential theft",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+      "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertiseme...",
+      "lien": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+      "titre": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+      "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    },
+    {
+      "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "date": "2026-12-04",
+      "source": "CNIL",
+      "categorie": "Réglementation",
+      "resume": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle o...",
+      "lien": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers"
+    },
+    {
+      "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "categorie": "Réseau & Protocoles",
+      "resume": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked ...",
+      "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    },
+    {
+      "titre": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
       "date": "2026-12-03",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI compan...",
-      "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      "resume": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go...",
+      "lien": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
     },
     {
-      "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
       "date": "2026-12-03",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tr...",
-      "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user...",
+      "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
     },
     {
-      "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "date": "2026-12-03",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activi...",
-      "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
-    },
-    {
-      "titre": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+      "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
       "date": "2026-12-03",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA...",
-      "lien": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/"
+      "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Andro...",
+      "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/"
     },
     {
-      "titre": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+      "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
       "date": "2026-12-03",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA e...",
-      "lien": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/"
-    },
-    {
-      "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "date": "2026-12-03",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-    },
-    {
-      "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the co...",
-      "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
-    },
-    {
-      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize co...",
-      "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-    },
-    {
-      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The ...",
-      "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-    },
-    {
-      "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start usin...",
-      "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
-    },
-    {
-      "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns...",
-      "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    },
-    {
-      "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "date": "2026-12-02",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform calle...",
-      "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    },
-    {
-      "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribué...",
-      "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/"
-    },
-    {
-      "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée ...",
-      "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/"
-    },
-    {
-      "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail ex...",
-      "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/"
-    },
-    {
-      "titre": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le probl...",
-      "lien": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/"
-    },
-    {
-      "titre": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC,...",
-      "lien": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/"
-    },
-    {
-      "titre": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-      "date": "2026-12-02",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille d...",
-      "lien": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/"
-    },
-    {
-      "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-    },
-    {
-      "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-    },
-    {
-      "titre": "New TZRat Android malware silently livestreams victims’ screens",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
-    },
-    {
-      "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-    },
-    {
-      "titre": "Foxconn confirms security breach after hackers demand $15 million",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-    },
-    {
-      "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "date": "2026-12-02",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and wh...",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
+      "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux cof...",
+      "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/"
     }
   ]
 }
