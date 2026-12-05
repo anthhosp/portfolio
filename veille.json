@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-04 14:51 UTC",
+  "updated_at": "2026-12-05 15:37 UTC",
   "articles": [
+    {
+      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From ...",
+      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "titre": "The State of Cybersecurity in the Age of AI",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems...",
+      "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patc...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian di...",
+      "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+      "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Kn...",
+      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+      "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+      "date": "2026-12-05",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows...",
+      "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/"
+    },
+    {
+      "titre": "GL.iNet admits using reverse shells on routers during breach response",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [....",
+      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "[...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    },
+    {
+      "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. Th...",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
     {
       "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
       "date": "2026-12-04",
@@ -26,14 +98,6 @@
       "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
     },
     {
-      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From ...",
-      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-    },
-    {
       "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "date": "2026-12-04",
       "source": "The Hacker News",
@@ -42,20 +106,20 @@
       "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
     },
     {
-      "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
       "date": "2026-12-04",
-      "source": "The Hacker News",
+      "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial m...",
-      "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance ...",
+      "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/"
     },
     {
-      "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
       "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup e...",
-      "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Win...",
+      "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/"
     },
     {
       "titre": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
@@ -90,108 +154,44 @@
       "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/"
     },
     {
+      "titre": "G.SKILL website hacked to distribute malware in software downloads",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
+    {
+      "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+      "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptog...",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
+    {
+      "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hackin...",
+      "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+    },
+    {
       "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "date": "2026-12-04",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
       "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
-    },
-    {
-      "titre": "OpenEMR healthcare software bugs exploited for credential theft",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-    },
-    {
-      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
-    },
-    {
-      "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertiseme...",
-      "lien": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
-    },
-    {
-      "titre": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-    },
-    {
-      "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-    },
-    {
-      "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-    },
-    {
-      "titre": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-      "date": "2026-12-04",
-      "source": "CNIL",
-      "categorie": "Réglementation",
-      "resume": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle o...",
-      "lien": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers"
-    },
-    {
-      "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "date": "2026-12-03",
-      "source": "The Hacker News",
-      "categorie": "Réseau & Protocoles",
-      "resume": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked ...",
-      "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-    },
-    {
-      "titre": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "date": "2026-12-03",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go...",
-      "lien": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
-    },
-    {
-      "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "date": "2026-12-03",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user...",
-      "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
-    },
-    {
-      "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
-      "date": "2026-12-03",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Andro...",
-      "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/"
-    },
-    {
-      "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-      "date": "2026-12-03",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux cof...",
-      "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/"
     }
   ]
 }
