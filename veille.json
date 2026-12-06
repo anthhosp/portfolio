@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-05 15:37 UTC",
+  "updated_at": "2026-12-06 15:40 UTC",
   "articles": [
+    {
+      "titre": "Monash IVF data breach exposes fertility, patient data",
+      "date": "2026-12-06",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
+    {
+      "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of u...",
+      "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+      "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (...",
+      "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
     {
       "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "date": "2026-12-05",
@@ -50,6 +74,22 @@
       "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/"
     },
     {
+      "titre": "Mixpanel discloses new security breach impacting customers",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
       "titre": "GL.iNet admits using reverse shells on routers during breach response",
       "date": "2026-12-05",
       "source": "BleepingComputer",
@@ -88,22 +128,6 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating ...",
       "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    },
-    {
-      "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state...",
-      "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
-    },
-    {
-      "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said...",
-      "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
     },
     {
       "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
@@ -168,30 +192,6 @@
       "categorie": "Cybersécurité",
       "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-    },
-    {
-      "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptog...",
-      "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-    },
-    {
-      "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hackin...",
-      "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
-    },
-    {
-      "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "date": "2026-12-04",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
     }
   ]
 }
