@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-06 15:40 UTC",
+  "updated_at": "2026-12-08 18:25 UTC",
   "articles": [
     {
-      "titre": "Monash IVF data breach exposes fertility, patient data",
-      "date": "2026-12-06",
-      "source": "BleepingComputer",
+      "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+      "resume": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pen...",
+      "lien": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
     },
     {
-      "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "date": "2026-12-05",
+      "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker in...",
+      "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+    },
+    {
+      "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to An...",
+      "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+    },
+    {
+      "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "date": "2026-12-08",
       "source": "The Hacker News",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of u...",
-      "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      "resume": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infra...",
+      "lien": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
     },
     {
-      "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "date": "2026-12-05",
+      "titre": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "date": "2026-12-08",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (...",
-      "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      "resume": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you do...",
+      "lien": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
     },
     {
-      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "date": "2026-12-05",
+      "titre": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "date": "2026-12-08",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From ...",
-      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of ac...",
+      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
     },
     {
-      "titre": "The State of Cybersecurity in the Age of AI",
-      "date": "2026-12-05",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems...",
-      "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
-    },
-    {
-      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "date": "2026-12-05",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patc...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-    },
-    {
-      "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "date": "2026-12-05",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian di...",
-      "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
-    },
-    {
-      "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "date": "2026-12-05",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Kn...",
-      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    },
-    {
-      "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
-      "date": "2026-12-05",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows...",
-      "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/"
-    },
-    {
-      "titre": "Mixpanel discloses new security breach impacting customers",
-      "date": "2026-12-05",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-    },
-    {
-      "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "date": "2026-12-05",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    },
-    {
-      "titre": "GL.iNet admits using reverse shells on routers during breach response",
-      "date": "2026-12-05",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [....",
-      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-    },
-    {
-      "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "date": "2026-12-05",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "[...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
-    },
-    {
-      "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. Th...",
-      "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-    },
-    {
-      "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of...",
-      "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
-    },
-    {
-      "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "date": "2026-12-04",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating ...",
-      "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    },
-    {
-      "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-      "date": "2026-12-04",
+      "titre": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance ...",
-      "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/"
+      "resume": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour ...",
+      "lien": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/"
     },
     {
-      "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
-      "date": "2026-12-04",
+      "titre": "ibou : le moteur de recherche français et souverain ouvre à tous",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke : l’alternative open source à l’Explorateur de Win...",
-      "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/"
+      "resume": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le post ibou : le moteur de recherche français et souvera...",
+      "lien": "https://www.it-connect.fr/ibou-moteur-recherche-francais/"
     },
     {
-      "titre": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
-      "date": "2026-12-04",
+      "titre": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir. Le post Docker Desktop : l’hyperviseur maison Docker VMM passe en...",
-      "lien": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/"
+      "resume": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le post Black Friday prolongé chez GoDeal24 : dernière ...",
+      "lien": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/"
     },
     {
-      "titre": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
-      "date": "2026-12-04",
+      "titre": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux...",
-      "lien": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/"
+      "resume": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrett...",
+      "lien": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/"
     },
     {
-      "titre": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
-      "date": "2026-12-04",
+      "titre": "Firefox 162 : import des données d’Arc, anti-fingerprinting sur Android… Découvrez les nouveautés !",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’...",
-      "lien": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/"
+      "resume": "Firefox 162 importe les Spaces et favoris d'Arc à deux semaines de sa fermeture, et renforce l'anti-fingerprinting sur Android. Voici l'essentiel à savoir. Le post Firefox 162 : import des données d’Arc, anti-f...",
+      "lien": "https://www.it-connect.fr/firefox-162-import-arc-nouveautes/"
     },
     {
-      "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
-      "date": "2026-12-04",
+      "titre": "Installer Nextcloud avec Docker : le guide pas à pas pour auto-héberger son Cloud",
+      "date": "2026-12-08",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions gr...",
-      "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/"
+      "resume": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide p...",
+      "lien": "https://www.it-connect.fr/tuto-installer-nextcloud-docker/"
     },
     {
-      "titre": "G.SKILL website hacked to distribute malware in software downloads",
-      "date": "2026-12-04",
+      "titre": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
+      "date": "2026-12-08",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent su...",
+      "lien": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/"
+    },
+    {
+      "titre": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+      "date": "2026-12-08",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater vot...",
+      "lien": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/"
+    },
+    {
+      "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "date": "2026-12-08",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+      "resume": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
     },
     {
-      "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "date": "2026-12-04",
+      "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "date": "2026-12-08",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      "resume": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, c...",
+      "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+    },
+    {
+      "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+      "titre": "Australia Post discloses data breach affecting 5 million customers",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+      "titre": "Woolworths shuts down website, online shopping after new breach",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+      "titre": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+      "titre": "AARP takes systems offline over AI-related security concerns",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    },
+    {
+      "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "date": "2026-12-08",
+      "source": "CNIL",
+      "categorie": "Cybersécurité",
+      "resume": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé...",
+      "lien": "https://www.cnil.fr/fr/paname"
+    },
+    {
+      "titre": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" Acco...",
+      "lien": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+      "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fai...",
+      "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
     }
   ]
 }
