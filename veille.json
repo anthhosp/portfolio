@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-11 23:30 UTC",
+  "updated_at": "2026-12-12 22:11 UTC",
   "articles": [
+    {
+      "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "date": "2026-12-12",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using...",
+      "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+    },
+    {
+      "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "date": "2026-12-12",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's ho...",
+      "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+      "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "date": "2026-12-12",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On o...",
+      "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
+    {
+      "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "date": "2026-12-12",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, ...",
+      "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    },
+    {
+      "titre": "EVE Online data breach exposes players' real-world identities",
+      "date": "2026-12-12",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+      "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "date": "2026-12-12",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could sl...",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+    },
+    {
+      "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "date": "2026-12-12",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications a...",
+      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+    },
     {
       "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
       "date": "2026-12-11",
@@ -48,38 +104,6 @@
       "categorie": "Cybersécurité",
       "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and ...",
       "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
-    },
-    {
-      "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "date": "2026-12-11",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report publis...",
-      "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-    },
-    {
-      "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "date": "2026-12-11",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improvin...",
-      "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
-    },
-    {
-      "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "date": "2026-12-11",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the compa...",
-      "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
-    },
-    {
-      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "date": "2026-12-11",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS sco...",
-      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
     },
     {
       "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
@@ -168,30 +192,6 @@
       "categorie": "Cybersécurité",
       "resume": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-    },
-    {
-      "titre": "Unpatched critical orjson Python library flaws allow code execution",
-      "date": "2026-12-11",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execu...",
-      "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
-    },
-    {
-      "titre": "FL Studio tells users 'please update' to fix code execution flaw",
-      "date": "2026-12-11",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run co...",
-      "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
-    },
-    {
-      "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "date": "2026-12-11",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the...",
-      "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
     }
   ]
 }
