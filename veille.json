@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12 22:11 UTC",
+  "updated_at": "2026-12-13 21:35 UTC",
   "articles": [
+    {
+      "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "date": "2026-12-13",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing...",
+      "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
+    {
+      "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "date": "2026-12-13",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+    },
     {
       "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "date": "2026-12-12",
@@ -98,14 +114,6 @@
       "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
     },
     {
-      "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "date": "2026-12-11",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and ...",
-      "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
-    },
-    {
       "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
       "date": "2026-12-11",
       "source": "IT-Connect",
@@ -184,14 +192,6 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [......",
       "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
-    },
-    {
-      "titre": "Czech government shuts down IT systems to contain cyberattack",
-      "date": "2026-12-11",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
     }
   ]
 }
