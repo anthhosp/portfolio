@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-13 21:35 UTC",
+  "updated_at": "2026-12-15 01:42 UTC",
   "articles": [
     {
-      "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "date": "2026-12-13",
+      "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "date": "2026-12-14",
+      "source": "The Hacker News",
+      "categorie": "Réseau & Protocoles",
+      "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication c...",
+      "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
+    {
+      "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing...",
-      "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      "resume": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds ...",
+      "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     },
     {
-      "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "date": "2026-12-13",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
-    },
-    {
-      "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "date": "2026-12-12",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using...",
-      "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-    },
-    {
-      "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "date": "2026-12-12",
+      "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Infrastructure & Cloud",
-      "resume": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's ho...",
-      "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      "resume": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an A...",
+      "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
     },
     {
-      "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "date": "2026-12-12",
+      "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On o...",
-      "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      "resume": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the invest...",
+      "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
     },
     {
-      "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "date": "2026-12-12",
+      "titre": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, ...",
-      "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      "resume": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mc...",
+      "lien": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
     },
     {
-      "titre": "EVE Online data breach exposes players' real-world identities",
-      "date": "2026-12-12",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-      "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "date": "2026-12-12",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could sl...",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-    },
-    {
-      "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "date": "2026-12-12",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications a...",
-      "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-    },
-    {
-      "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "date": "2026-12-11",
+      "titre": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-cont...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      "resume": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed...",
+      "lien": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
     },
     {
-      "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "date": "2026-12-11",
+      "titre": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-...",
-      "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+      "resume": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a p...",
+      "lien": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
     },
     {
-      "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "date": "2026-12-11",
+      "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkou...",
-      "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+      "resume": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Infor...",
+      "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
     },
     {
-      "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "date": "2026-12-11",
+      "titre": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first...",
-      "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      "resume": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, ...",
+      "lien": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
     },
     {
-      "titre": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "date": "2026-12-11",
+      "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "date": "2026-12-14",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Mi...",
-      "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      "resume": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anth...",
+      "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
     },
     {
-      "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
-      "date": "2026-12-11",
+      "titre": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+      "date": "2026-12-14",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adr...",
+      "lien": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/"
+    },
+    {
+      "titre": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+      "date": "2026-12-14",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’en...",
+      "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/"
+    },
+    {
+      "titre": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
+      "date": "2026-12-14",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA. Le post Cryptographie : comprendre RSA, les courbe...",
-      "lien": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/"
+      "resume": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 a...",
+      "lien": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/"
     },
     {
-      "titre": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
-      "date": "2026-12-11",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir. Le post Hiren’s BootCD PE 2.0.0 : Secure Boot, pi...",
-      "lien": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/"
-    },
-    {
-      "titre": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-      "date": "2026-12-11",
+      "titre": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
+      "date": "2026-12-14",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de ...",
-      "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/"
+      "resume": "NemesIIS, zero-day IIS, PowerShell durci : voici les mises à jour de décembre 2026 à installer sur Windows Server, sans oublier celle de .NET Framework. Le post Windows Server : voici les nouveautés et changeme...",
+      "lien": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/"
     },
     {
-      "titre": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
-      "date": "2026-12-11",
+      "titre": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
+      "date": "2026-12-14",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir. Le post Zorin OS 18.2 : Wine 11, polices compatibles...",
-      "lien": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/"
+      "resume": "Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait. Le post Panne Azure : une panne de 11 heures à caus...",
+      "lien": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/"
     },
     {
-      "titre": "Tuta Drive passe en bêta publique : le stockage en ligne chiffré et post-quantique de Tuta",
-      "date": "2026-12-11",
+      "titre": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+      "date": "2026-12-14",
       "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Tuta Drive, le stockage chiffré de bout en bout de Tuta, passe en bêta publique avec un protocole conçu pour protéger les données des ordinateurs quantiques. Le post Tuta Drive passe en bêta publique : le stock...",
-      "lien": "https://www.it-connect.fr/tuta-drive-beta-publique-stockage-chiffre-post-quantique/"
+      "resume": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir. Le post WSL 3.1 : Azure Linux 4, redémarrage des conten...",
+      "lien": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/"
     },
     {
-      "titre": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
-      "date": "2026-12-11",
+      "titre": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+      "date": "2026-12-14",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse. Le post Anthropic interdit d’utiliser Claude pour d...",
-      "lien": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/"
+      "resume": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite...",
+      "lien": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/"
     },
     {
-      "titre": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
-      "date": "2026-12-11",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins ...",
-      "lien": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/"
-    },
-    {
-      "titre": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
-      "date": "2026-12-11",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day...",
-      "lien": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/"
-    },
-    {
-      "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "date": "2026-12-11",
+      "titre": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "date": "2026-12-14",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+      "resume": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
     },
     {
-      "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "date": "2026-12-11",
+      "titre": "Official Windows Mailbird installer compromised to push malware",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    },
+    {
+      "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+    },
+    {
+      "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the sei...",
+      "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+      "titre": "Backup is now a security control: Building the 2027 MSP stack",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevent...",
+      "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
+    },
+    {
+      "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    },
+    {
+      "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "date": "2026-12-14",
       "source": "BleepingComputer",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [......",
-      "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+      "resume": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
     }
   ]
 }
