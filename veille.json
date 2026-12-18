@@ -1,53 +1,125 @@
 {
-  "updated_at": "2026-12-17 13:03 UTC",
+  "updated_at": "2026-12-18 12:44 UTC",
   "articles": [
     {
-      "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "date": "2026-12-17",
+      "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "date": "2026-12-18",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026,...",
-      "lien": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maint...",
+      "lien": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
     },
     {
-      "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "date": "2026-12-17",
+      "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "date": "2026-12-18",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appli...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+      "resume": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the ca...",
+      "lien": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
     },
     {
-      "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "date": "2026-12-17",
+      "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "date": "2026-12-18",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Sa...",
-      "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+      "categorie": "Réseau & Protocoles",
+      "resume": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI appli...",
+      "lien": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
     },
     {
-      "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "date": "2026-12-17",
+      "titre": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "date": "2026-12-18",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's da...",
-      "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+      "categorie": "Infrastructure & Cloud",
+      "resume": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an att...",
+      "lien": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
     },
     {
-      "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "date": "2026-12-17",
+      "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "date": "2026-12-18",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to...",
-      "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vul...",
+      "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     },
     {
-      "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "date": "2026-12-17",
+      "titre": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "date": "2026-12-18",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal fla...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+      "resume": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager ...",
+      "lien": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026...",
+      "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as ...",
+      "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploi...",
+      "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
+      "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
+    {
+      "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+      "titre": "1Password links November security breach to fake job interview",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+      "date": "2026-12-17",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est ...",
+      "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
     },
     {
       "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
@@ -74,124 +146,52 @@
       "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/"
     },
     {
-      "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "titre": "Booking.com warns of third-party breach exposing ID verification data",
       "date": "2026-12-17",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+      "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
     },
     {
-      "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "titre": "Redis suffers security breach exposing customer database backups",
       "date": "2026-12-17",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+      "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
     },
     {
-      "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "titre": "Germany sends Android device alerts to Keenadu malware victims",
       "date": "2026-12-17",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+      "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
     },
     {
-      "titre": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    },
+    {
+      "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "date": "2026-12-17",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [.....",
-      "lien": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
     },
     {
-      "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "date": "2026-12-16",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the...",
-      "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-      "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "date": "2026-12-16",
-      "source": "The Hacker News",
-      "categorie": "Réseau & Protocoles",
-      "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no...",
-      "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-      "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "date": "2026-12-16",
-      "source": "The Hacker News",
+      "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinst...",
-      "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    },
-    {
-      "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "date": "2026-12-16",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers ...",
-      "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    },
-    {
-      "titre": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF. Le post Portable Markdown : ce nouveau format open source veut concurrencer...",
-      "lien": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/"
-    },
-    {
-      "titre": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait. Le post VirtualBox : le développement presque à l’arrêt, Orac...",
-      "lien": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/"
-    },
-    {
-      "titre": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolution...",
-      "lien": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/"
-    },
-    {
-      "titre": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix. Le post Bon plan Noël 2026 : jusqu’à 60 € de remise ...",
-      "lien": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/"
-    },
-    {
-      "titre": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon : Microsoft réécrit son outil de journalisation e...",
-      "lien": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/"
-    },
-    {
-      "titre": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitiveme...",
-      "lien": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/"
-    },
-    {
-      "titre": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
-      "date": "2026-12-16",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon. Le post Le top du mini-PC chez VZMORE : les offres d...",
-      "lien": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/"
+      "resume": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate pote...",
+      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ]
 }
