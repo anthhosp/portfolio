@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-18 12:44 UTC",
+  "updated_at": "2026-12-19 12:06 UTC",
   "articles": [
+    {
+      "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "date": "2026-12-19",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a ...",
+      "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    },
+    {
+      "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "date": "2026-12-19",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will he...",
+      "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "date": "2026-12-19",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to it...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOM...",
+      "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to h...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
     {
       "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "date": "2026-12-18",
@@ -42,44 +82,44 @@
       "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     },
     {
-      "titre": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "date": "2026-12-18",
-      "source": "The Hacker News",
+      "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager ...",
-      "lien": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
     },
     {
-      "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "titre": "FreshBooks takes accounting platform offline after security threat",
       "date": "2026-12-18",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
-    },
-    {
-      "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "date": "2026-12-18",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026...",
-      "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "date": "2026-12-18",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as ...",
-      "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-      "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "date": "2026-12-18",
-      "source": "The Hacker News",
+      "source": "BleepingComputer",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploi...",
-      "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+      "resume": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+    },
+    {
+      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "titre": "Side-channel attack could leak 1Password vault data to any site",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked....",
+      "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated securi...",
+      "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
     },
     {
       "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -114,6 +154,22 @@
       "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
     },
     {
+      "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "date": "2026-12-18",
+      "source": "CNIL",
+      "categorie": "Réglementation",
+      "resume": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplif...",
+      "lien": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee"
+    },
+    {
+      "titre": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "date": "2026-12-18",
+      "source": "CNIL",
+      "categorie": "Réglementation",
+      "resume": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé ...",
+      "lien": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales"
+    },
+    {
       "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
       "date": "2026-12-17",
       "source": "IT-Connect",
@@ -136,62 +192,6 @@
       "categorie": "Cybersécurité",
       "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 a...",
       "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/"
-    },
-    {
-      "titre": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-      "date": "2026-12-17",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’...",
-      "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/"
-    },
-    {
-      "titre": "Booking.com warns of third-party breach exposing ID verification data",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-    },
-    {
-      "titre": "Redis suffers security breach exposing customer database backups",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    },
-    {
-      "titre": "Germany sends Android device alerts to Keenadu malware victims",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    },
-    {
-      "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-    },
-    {
-      "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-    },
-    {
-      "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "date": "2026-12-17",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate pote...",
-      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ]
 }
