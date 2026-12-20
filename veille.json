@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:06 UTC",
+  "updated_at": "2026-12-20 12:15 UTC",
   "articles": [
     {
       "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -24,6 +24,22 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to it...",
       "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "date": "2026-12-19",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Ant...",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "date": "2026-12-19",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
     },
     {
       "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -146,14 +162,6 @@
       "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
     },
     {
-      "titre": "1Password links November security breach to fake job interview",
-      "date": "2026-12-18",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
       "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
       "date": "2026-12-18",
       "source": "CNIL",
@@ -184,14 +192,6 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos a...",
       "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/"
-    },
-    {
-      "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-      "date": "2026-12-17",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 a...",
-      "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/"
     }
   ]
 }
