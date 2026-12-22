@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-21 15:20 UTC",
+  "updated_at": "2026-12-22 13:59 UTC",
   "articles": [
     {
-      "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "date": "2026-12-21",
+      "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "date": "2026-12-22",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an informati...",
-      "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      "resume": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which u...",
+      "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
     },
     {
-      "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "date": "2026-12-21",
+      "titre": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "date": "2026-12-22",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The...",
-      "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+      "resume": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model develope...",
+      "lien": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
     },
     {
-      "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "date": "2026-12-21",
+      "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "date": "2026-12-22",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment ...",
-      "lien": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+      "resume": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the we...",
+      "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     },
     {
-      "titre": "Your Post-Quantum Migration Needs Five Deadlines",
-      "date": "2026-12-21",
+      "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "date": "2026-12-22",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic...",
-      "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+      "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in De...",
+      "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
     },
     {
-      "titre": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "date": "2026-12-21",
+      "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "date": "2026-12-22",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors target...",
-      "lien": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+      "resume": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0)...",
+      "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
     },
     {
-      "titre": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "date": "2026-12-21",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organi...",
-      "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-    },
-    {
-      "titre": "Nestlé data breach exposed information of 1 million accounts",
-      "date": "2026-12-21",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 milli...",
-      "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-    },
-    {
-      "titre": "European railway operator Eurostar discloses data breach",
-      "date": "2026-12-21",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-    },
-    {
-      "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "date": "2026-12-21",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their pas...",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-    },
-    {
-      "titre": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
-      "date": "2026-12-21",
-      "source": "CNIL",
-      "categorie": "Réglementation",
-      "resume": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marqu...",
-      "lien": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd"
-    },
-    {
-      "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "date": "2026-12-20",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-    },
-    {
-      "titre": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "date": "2026-12-19",
+      "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "date": "2026-12-22",
       "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since Decembe...",
+      "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+      "titre": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporaril...",
+      "lien": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    },
+    {
+      "titre": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+      "date": "2026-12-22",
+      "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a ...",
-      "lien": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+      "resume": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc. Le post Swaks : le couteau suisse pour tester un serveur...",
+      "lien": "https://www.it-connect.fr/swaks-tester-serveur-smtp/"
     },
     {
-      "titre": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "date": "2026-12-19",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will he...",
-      "lien": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-    },
-    {
-      "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "date": "2026-12-19",
-      "source": "The Hacker News",
+      "titre": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+      "date": "2026-12-22",
+      "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to it...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      "resume": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point ! Le post Komodo 2.4 passe au post-quantique : où en sont P...",
+      "lien": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/"
     },
     {
-      "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "date": "2026-12-19",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Ant...",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-    },
-    {
-      "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "date": "2026-12-19",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-    },
-    {
-      "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "date": "2026-12-18",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOM...",
-      "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-    },
-    {
-      "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "date": "2026-12-18",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to h...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-    },
-    {
-      "titre": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "date": "2026-12-18",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-    },
-    {
-      "titre": "FreshBooks takes accounting platform offline after security threat",
-      "date": "2026-12-18",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-    },
-    {
-      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "date": "2026-12-18",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-    },
-    {
-      "titre": "Revoir le webinaire - La procédure de sanction simplifiée",
-      "date": "2026-12-18",
-      "source": "CNIL",
-      "categorie": "Réglementation",
-      "resume": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplif...",
-      "lien": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee"
-    },
-    {
-      "titre": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
-      "date": "2026-12-18",
-      "source": "CNIL",
-      "categorie": "Réglementation",
-      "resume": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé ...",
-      "lien": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales"
-    },
-    {
-      "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-      "date": "2026-12-17",
+      "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+      "date": "2026-12-22",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est ...",
-      "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/"
+      "resume": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux ...",
+      "lien": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/"
+    },
+    {
+      "titre": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
+      "date": "2026-12-22",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstitue...",
+      "lien": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/"
+    },
+    {
+      "titre": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+      "date": "2026-12-22",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’i...",
+      "lien": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/"
+    },
+    {
+      "titre": "Archetyp dark web marketplace admin gets nine years in prison",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    },
+    {
+      "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+      "titre": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+      "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Cr...",
+      "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+      "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. T...",
+      "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    },
+    {
+      "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio h...",
+      "lien": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    },
+    {
+      "titre": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+      "date": "2026-12-21",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour ...",
+      "lien": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/"
+    },
+    {
+      "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+      "date": "2026-12-21",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avo...",
+      "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/"
+    },
+    {
+      "titre": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+      "date": "2026-12-21",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-...",
+      "lien": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/"
+    },
+    {
+      "titre": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+      "date": "2026-12-21",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange d...",
+      "lien": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/"
+    },
+    {
+      "titre": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+      "date": "2026-12-21",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques viei...",
+      "lien": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/"
     }
   ]
 }
