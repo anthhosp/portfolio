@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-25 13:45 UTC",
+  "updated_at": "2026-12-26 13:02 UTC",
   "articles": [
+    {
+      "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "date": "2026-12-26",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The inci...",
+      "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "date": "2026-12-26",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. Accor...",
+      "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
+      "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+      "date": "2026-12-26",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une ...",
+      "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/"
+    },
+    {
+      "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-mo...",
+      "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
+    {
+      "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "categorie": "Réseau & Protocoles",
+      "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress we...",
+      "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
+    {
+      "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has be...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's Pos...",
+      "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
     {
       "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "date": "2026-12-25",
@@ -34,52 +90,12 @@
       "lien": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
     },
     {
-      "titre": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "date": "2026-12-25",
-      "source": "The Hacker News",
+      "source": "BleepingComputer",
       "categorie": "Infrastructure & Cloud",
-      "resume": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occu...",
-      "lien": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-    },
-    {
-      "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intel...",
-      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-      "titre": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pag...",
-      "lien": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-    },
-    {
-      "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regula...",
-      "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-    },
-    {
-      "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According ...",
-      "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-    },
-    {
-      "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - ...",
-      "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+      "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     },
     {
       "titre": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
@@ -176,22 +192,6 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR…...",
       "lien": "https://www.it-connect.fr/immich-4-0-nouveautes/"
-    },
-    {
-      "titre": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS L...",
-      "lien": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/"
-    },
-    {
-      "titre": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient ...",
-      "lien": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/"
     }
   ]
 }
