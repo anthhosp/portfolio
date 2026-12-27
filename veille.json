@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26 13:02 UTC",
+  "updated_at": "2026-12-27 13:16 UTC",
   "articles": [
+    {
+      "titre": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+      "date": "2026-12-27",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore d...",
+      "lien": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/"
+    },
     {
       "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "date": "2026-12-26",
@@ -18,12 +26,60 @@
       "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     },
     {
+      "titre": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+      "date": "2026-12-26",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire. Le post Kali Linux 2026.4 : GNOME 51, cinq nouveaux outi...",
+      "lien": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/"
+    },
+    {
+      "titre": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+      "date": "2026-12-26",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans...",
+      "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
+    },
+    {
+      "titre": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+      "date": "2026-12-26",
+      "source": "IT-Connect",
+      "categorie": "Réseau & Protocoles",
+      "resume": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos rés...",
+      "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/"
+    },
+    {
       "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
       "date": "2026-12-26",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
       "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une ...",
       "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/"
+    },
+    {
+      "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "date": "2026-12-26",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+      "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "date": "2026-12-26",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptoc...",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+      "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "date": "2026-12-26",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwa...",
+      "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
     },
     {
       "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -136,62 +192,6 @@
       "categorie": "Cybersécurité",
       "resume": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
-    },
-    {
-      "titre": "MongoDB warns of critical flaw enabling admin password resets",
-      "date": "2026-12-24",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    },
-    {
-      "titre": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de...",
-      "lien": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/"
-    },
-    {
-      "titre": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une fail...",
-      "lien": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/"
-    },
-    {
-      "titre": "Claude Code : comment connecter votre compte Canva via MCP ?",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publ...",
-      "lien": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/"
-    },
-    {
-      "titre": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés. Le post PowerToys 0.103 est disponible : Microsoft améliore la sta...",
-      "lien": "https://www.it-connect.fr/powertoys-0-103-nouveautes/"
-    },
-    {
-      "titre": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir. Le post Magnolia : une future alternative européenne à Let’s Encr...",
-      "lien": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/"
-    },
-    {
-      "titre": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
-      "date": "2026-12-23",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître. Le post immich 4.0 est là : connexion par passkey, photos HDR…...",
-      "lien": "https://www.it-connect.fr/immich-4-0-nouveautes/"
     }
   ]
 }
