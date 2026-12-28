@@ -1,197 +1,197 @@
 {
-  "updated_at": "2026-12-27 13:16 UTC",
+  "updated_at": "2026-12-28 16:39 UTC",
   "articles": [
     {
-      "titre": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+      "titre": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to st...",
+      "lien": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "titre": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, whi...",
+      "lien": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+      "titre": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The m...",
+      "lien": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    },
+    {
+      "titre": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following simil...",
+      "lien": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+      "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM with...",
+      "lien": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces ...",
+      "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "titre": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases,...",
+      "lien": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    },
+    {
+      "titre": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the secur...",
+      "lien": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+      "titre": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's st...",
+      "lien": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
+    {
+      "titre": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir...",
+      "lien": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/"
+    },
+    {
+      "titre": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE. Le post CachyOS Server Edition est disponible : des im...",
+      "lien": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/"
+    },
+    {
+      "titre": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du cod...",
+      "lien": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/"
+    },
+    {
+      "titre": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles. Le post Calendrier de l’Avent 2026 : le récap’ des 24 outils...",
+      "lien": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/"
+    },
+    {
+      "titre": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer vo...",
+      "lien": "https://www.it-connect.fr/home-assistant-installer-application-officielle/"
+    },
+    {
+      "titre": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-...",
+      "lien": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/"
+    },
+    {
+      "titre": "Mistral AI discloses breach, asks users to rotate credentials",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "titre": "Anthropic removes Claude app system scanner after privacy backlash",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+      "titre": "Microsoft to disable Exchange Online basic auth by default in January",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    },
+    {
+      "titre": "Microsoft Teams now lets admins block custom file extensions",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    },
+    {
+      "titre": "Academic publishing giant Springer Nature hit by cyberattack",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "titre": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+      "date": "2026-12-27",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un lan...",
+      "lien": "https://www.it-connect.fr/blood-langage-programmation-opencode/"
+    },
+    {
+      "titre": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+      "date": "2026-12-27",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas...",
+      "lien": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/"
+    },
+    {
+      "titre": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
       "date": "2026-12-27",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore d...",
-      "lien": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/"
+      "resume": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de ...",
+      "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/"
     },
     {
-      "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "date": "2026-12-26",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The inci...",
-      "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-    },
-    {
-      "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "date": "2026-12-26",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. Accor...",
-      "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-    },
-    {
-      "titre": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
-      "date": "2026-12-26",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire. Le post Kali Linux 2026.4 : GNOME 51, cinq nouveaux outi...",
-      "lien": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/"
-    },
-    {
-      "titre": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
-      "date": "2026-12-26",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans...",
-      "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
-    },
-    {
-      "titre": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
-      "date": "2026-12-26",
-      "source": "IT-Connect",
-      "categorie": "Réseau & Protocoles",
-      "resume": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos rés...",
-      "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/"
-    },
-    {
-      "titre": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
-      "date": "2026-12-26",
+      "titre": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+      "date": "2026-12-27",
       "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une ...",
-      "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/"
-    },
-    {
-      "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "date": "2026-12-26",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-    },
-    {
-      "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "date": "2026-12-26",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptoc...",
-      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-    },
-    {
-      "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "date": "2026-12-26",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwa...",
-      "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
-    },
-    {
-      "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-mo...",
-      "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-    },
-    {
-      "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Réseau & Protocoles",
-      "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress we...",
-      "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-    },
-    {
-      "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has be...",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-      "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's Pos...",
-      "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    },
-    {
-      "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in N...",
-      "lien": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-    },
-    {
-      "titre": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed...",
-      "lien": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-    },
-    {
-      "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported ye...",
-      "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-    },
-    {
-      "titre": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "date": "2026-12-25",
-      "source": "The Hacker News",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just ov...",
-      "lien": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    },
-    {
-      "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "date": "2026-12-25",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-    },
-    {
-      "titre": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
-      "date": "2026-12-24",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K. Le post Windows XP : Microsoft remixe le fond d’écra...",
-      "lien": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/"
-    },
-    {
-      "titre": "Singapore healthcare data breach impacts 1.1 million people",
-      "date": "2026-12-24",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-    },
-    {
-      "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "date": "2026-12-24",
-      "source": "BleepingComputer",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    },
-    {
-      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "date": "2026-12-24",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-      "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "date": "2026-12-24",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+      "resume": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique pe...",
+      "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/"
     }
   ]
 }
