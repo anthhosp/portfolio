@@ -1,77 +1,165 @@
 {
-  "updated_at": "2026-12-28 16:39 UTC",
+  "updated_at": "2026-12-29 14:59 UTC",
   "articles": [
     {
-      "titre": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "date": "2026-12-28",
+      "titre": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "date": "2026-12-29",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to st...",
-      "lien": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      "categorie": "Réseau & Protocoles",
+      "resume": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday....",
+      "lien": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
     },
     {
-      "titre": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "date": "2026-12-28",
+      "titre": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, whi...",
-      "lien": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      "resume": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a C...",
+      "lien": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
     },
     {
-      "titre": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "date": "2026-12-28",
+      "titre": "A Defensive Framework to Mitigate Agentic Attacks",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The m...",
-      "lien": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      "resume": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, re...",
+      "lien": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
     },
     {
-      "titre": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "date": "2026-12-28",
+      "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following simil...",
-      "lien": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rock...",
+      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     },
     {
-      "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "date": "2026-12-28",
+      "titre": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM with...",
-      "lien": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      "resume": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVS...",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     },
     {
-      "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "date": "2026-12-28",
+      "titre": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vu...",
+      "lien": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "titre": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Infrastructure & Cloud",
-      "resume": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces ...",
-      "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      "resume": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carrie...",
+      "lien": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
     },
     {
-      "titre": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "date": "2026-12-28",
+      "titre": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "date": "2026-12-29",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases,...",
-      "lien": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+      "categorie": "Infrastructure & Cloud",
+      "resume": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some cus...",
+      "lien": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     },
     {
-      "titre": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "date": "2026-12-28",
+      "titre": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "date": "2026-12-29",
       "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the secur...",
-      "lien": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      "categorie": "Infrastructure & Cloud",
+      "resume": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updat...",
+      "lien": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     },
     {
-      "titre": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "date": "2026-12-28",
+      "titre": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "date": "2026-12-29",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's st...",
-      "lien": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+      "resume": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's ins...",
+      "lien": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+    },
+    {
+      "titre": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+      "date": "2026-12-29",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel ...",
+      "lien": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/"
+    },
+    {
+      "titre": "Hidden Claude Code data collector used on less than 10% of users",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+      "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+      "titre": "Microsoft Defender fails to block malicious sites on iPhones",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+    },
+    {
+      "titre": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure...",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    },
+    {
+      "titre": "Citrix discloses breach, urges customers to rotate credentials",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+      "titre": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanne...",
+      "lien": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/"
+    },
+    {
+      "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des comma...",
+      "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/"
+    },
+    {
+      "titre": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secret...",
+      "lien": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/"
+    },
+    {
+      "titre": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+      "date": "2026-12-28",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration. Le post Proxmox Backup Server (PBS) : le guide complet pour...",
+      "lien": "https://www.it-connect.fr/tuto-proxmox-backup-server/"
     },
     {
       "titre": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
@@ -104,94 +192,6 @@
       "categorie": "Infrastructure & Cloud",
       "resume": "Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles. Le post Calendrier de l’Avent 2026 : le récap’ des 24 outils...",
       "lien": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/"
-    },
-    {
-      "titre": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
-      "date": "2026-12-28",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer vo...",
-      "lien": "https://www.it-connect.fr/home-assistant-installer-application-officielle/"
-    },
-    {
-      "titre": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-      "date": "2026-12-28",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-...",
-      "lien": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/"
-    },
-    {
-      "titre": "Mistral AI discloses breach, asks users to rotate credentials",
-      "date": "2026-12-28",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    },
-    {
-      "titre": "Anthropic removes Claude app system scanner after privacy backlash",
-      "date": "2026-12-28",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-    },
-    {
-      "titre": "Microsoft to disable Exchange Online basic auth by default in January",
-      "date": "2026-12-28",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
-    },
-    {
-      "titre": "Microsoft Teams now lets admins block custom file extensions",
-      "date": "2026-12-28",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
-    },
-    {
-      "titre": "Academic publishing giant Springer Nature hit by cyberattack",
-      "date": "2026-12-28",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
-    },
-    {
-      "titre": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
-      "date": "2026-12-27",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un lan...",
-      "lien": "https://www.it-connect.fr/blood-langage-programmation-opencode/"
-    },
-    {
-      "titre": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
-      "date": "2026-12-27",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas...",
-      "lien": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/"
-    },
-    {
-      "titre": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
-      "date": "2026-12-27",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de ...",
-      "lien": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/"
-    },
-    {
-      "titre": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
-      "date": "2026-12-27",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique pe...",
-      "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/"
     }
   ]
 }
