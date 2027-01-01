@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-31 14:31 UTC",
+  "updated_at": "2027-01-01 14:57 UTC",
   "articles": [
+    {
+      "titre": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of ent...",
+      "lien": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    },
+    {
+      "titre": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous ...",
+      "lien": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    },
+    {
+      "titre": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Clau...",
+      "lien": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+      "titre": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"A...",
+      "lien": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+      "titre": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account ...",
+      "lien": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+      "titre": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CV...",
+      "lien": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+      "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "date": "2027-01-01",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Ev...",
+      "lien": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    },
+    {
+      "titre": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+      "date": "2027-01-01",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés. Le post Nuclei piégé par les agents IA de son propre éditeur : ...",
+      "lien": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/"
+    },
+    {
+      "titre": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "date": "2027-01-01",
+      "source": "BleepingComputer",
+      "categorie": "Cybersécurité",
+      "resume": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+      "titre": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking s...",
+      "lien": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
     {
       "titre": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "date": "2026-12-31",
@@ -18,44 +98,36 @@
       "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
     },
     {
-      "titre": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "titre": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
       "date": "2026-12-31",
-      "source": "The Hacker News",
+      "source": "IT-Connect",
       "categorie": "Infrastructure & Cloud",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vuln...",
-      "lien": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+      "resume": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel. Le post Grok 5 débarque en bêta : l’IA d’Elon Musk peut-el...",
+      "lien": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/"
     },
     {
-      "titre": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
       "date": "2026-12-31",
-      "source": "The Hacker News",
-      "categorie": "Réseau & Protocoles",
-      "resume": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out ...",
-      "lien": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-    },
-    {
-      "titre": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "date": "2026-12-31",
-      "source": "The Hacker News",
+      "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new ke...",
-      "lien": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      "resume": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel. Le post GitHub Actions au ralenti ? GitHub corrigea...",
+      "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/"
     },
     {
-      "titre": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "titre": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
       "date": "2026-12-31",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business softwar...",
-      "lien": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait. Le post Parcoursup : le site d’information piraté, 2 millions d’enreg...",
+      "lien": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/"
     },
     {
-      "titre": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "titre": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
       "date": "2026-12-31",
-      "source": "The Hacker News",
+      "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent h...",
-      "lien": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+      "resume": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer. Le post TP-Link Omada : une faille critique permet d’exécut...",
+      "lien": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/"
     },
     {
       "titre": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
@@ -90,108 +162,36 @@
       "lien": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/"
     },
     {
-      "titre": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
       "date": "2026-12-31",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+      "resume": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
     },
     {
-      "titre": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "date": "2026-12-30",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place...",
-      "lien": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
-    },
-    {
-      "titre": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "date": "2026-12-30",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and...",
-      "lien": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
-    },
-    {
-      "titre": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "date": "2026-12-30",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Ja...",
-      "lien": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
-    },
-    {
-      "titre": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est ...",
-      "lien": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/"
-    },
-    {
-      "titre": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P...",
-      "lien": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/"
-    },
-    {
-      "titre": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo...",
-      "lien": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/"
-    },
-    {
-      "titre": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait. Le post Windows 11 : un technicien du support Micr...",
-      "lien": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/"
-    },
-    {
-      "titre": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions...",
-      "lien": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/"
-    },
-    {
-      "titre": "Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "GoDeal24 a lancé une vente flash : des promos sur les tarifs des licences Windows 11, Office 2021, Office 2024 et Windows Server 2025. Le post Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows ...",
-      "lien": "https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/"
-    },
-    {
-      "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "date": "2026-12-30",
+      "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "date": "2026-12-31",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and ...",
-      "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      "resume": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
     },
     {
-      "titre": "Princess Cruises phishing emails use real customer booking data",
-      "date": "2026-12-30",
+      "titre": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "date": "2026-12-31",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+      "resume": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
     },
     {
-      "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "date": "2026-12-30",
+      "titre": "Zoho confirms data breach after hackers compromise employee accounts",
+      "date": "2026-12-31",
       "source": "BleepingComputer",
       "categorie": "Cybersécurité",
-      "resume": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      "resume": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
     }
   ]
 }
