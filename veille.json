@@ -1,6 +1,54 @@
 {
-  "updated_at": "2027-01-01 14:57 UTC",
+  "updated_at": "2027-01-02 13:43 UTC",
   "articles": [
+    {
+      "titre": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it s...",
+      "lien": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+    },
+    {
+      "titre": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses...",
+      "lien": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+    },
+    {
+      "titre": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the...",
+      "lien": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+    },
+    {
+      "titre": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "categorie": "Cybersécurité",
+      "resume": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The ex...",
+      "lien": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
+    {
+      "titre": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+      "date": "2027-01-02",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir. Le post Ladybird sur Windows : ce navigateur open sour...",
+      "lien": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/"
+    },
+    {
+      "titre": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+      "date": "2027-01-02",
+      "source": "IT-Connect",
+      "categorie": "Cybersécurité",
+      "resume": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger. Le post Cyberattaque chez Foxit : des documents eSign téléchargés...",
+      "lien": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/"
+    },
     {
       "titre": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "date": "2027-01-01",
@@ -30,7 +78,7 @@
       "date": "2027-01-01",
       "source": "The Hacker News",
       "categorie": "Cybersécurité",
-      "resume": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"A...",
+      "resume": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"At...",
       "lien": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     },
     {
@@ -50,12 +98,28 @@
       "lien": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     },
     {
-      "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "titre": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
       "date": "2027-01-01",
-      "source": "The Hacker News",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir. Le post Vos conversations avec Claude n’étaient pas si pri...",
+      "lien": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/"
+    },
+    {
+      "titre": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+      "date": "2027-01-01",
+      "source": "IT-Connect",
       "categorie": "Cybersécurité",
-      "resume": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Ev...",
-      "lien": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+      "resume": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel. Le post Caisse d’Épargne, Banque Populaire : des IBAN de...",
+      "lien": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/"
+    },
+    {
+      "titre": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+      "date": "2027-01-01",
+      "source": "IT-Connect",
+      "categorie": "Infrastructure & Cloud",
+      "resume": "Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir. Le post d0wnp0ur : ce kit de piratage cible les iPh...",
+      "lien": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/"
     },
     {
       "titre": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
@@ -72,30 +136,6 @@
       "categorie": "Cybersécurité",
       "resume": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-      "titre": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "date": "2026-12-31",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking s...",
-      "lien": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
-    },
-    {
-      "titre": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "date": "2026-12-31",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a po...",
-      "lien": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
-    },
-    {
-      "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "date": "2026-12-31",
-      "source": "The Hacker News",
-      "categorie": "Cybersécurité",
-      "resume": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempt...",
-      "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
     },
     {
       "titre": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
@@ -130,38 +170,6 @@
       "lien": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/"
     },
     {
-      "titre": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
-      "date": "2026-12-31",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’...",
-      "lien": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/"
-    },
-    {
-      "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
-      "date": "2026-12-31",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille du touchpad ASUS : non, il ne faut pas abandonner 23...",
-      "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/"
-    },
-    {
-      "titre": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
-      "date": "2026-12-31",
-      "source": "IT-Connect",
-      "categorie": "Cybersécurité",
-      "resume": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le post ConfusedTCP : 48 minutes suffisent pour faire pla...",
-      "lien": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/"
-    },
-    {
-      "titre": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
-      "date": "2026-12-31",
-      "source": "IT-Connect",
-      "categorie": "Infrastructure & Cloud",
-      "resume": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’...",
-      "lien": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/"
-    },
-    {
       "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
       "date": "2026-12-31",
       "source": "BleepingComputer",
@@ -184,14 +192,6 @@
       "categorie": "Cybersécurité",
       "resume": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
       "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
-    },
-    {
-      "titre": "Zoho confirms data breach after hackers compromise employee accounts",
-      "date": "2026-12-31",
-      "source": "BleepingComputer",
-      "categorie": "Cybersécurité",
-      "resume": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-      "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
     }
   ]
 }
